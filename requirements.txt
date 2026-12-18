@@ -1,0 +1,12 @@
+certifi==2026.11.20
+charset-normalizer==3.5.3
+exceptiongroup==1.2.2
+idna==3.22
+iniconfig==2.0.0
+packaging==24.2
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+requests==2.34.2
+tomli==2.2.1
+urllib3==2.8.1
